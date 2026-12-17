@@ -52,3 +52,4 @@ app/src/main/java/com/example/myapplaction/
 1. Clone this repository:
    ```bash
    git clone [https://github.com/](https://github.com/)<your-username>/StageSpark.git
+https://drive.google.com/file/d/1qg5h5GfcAa3UU7-LU0S9T-tKZtCINr1q/view?usp=drive_link
